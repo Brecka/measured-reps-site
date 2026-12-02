@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Measured Reps — drum practice with the 8-4-2-1 method</title>
+<meta name="description" content="Write a drum rhythm, hear it, and practice it with the 8-4-2-1 method. For iPhone.">
+<style>
+  :root { --bg:#0F141F; --panel:#1A2232; --line:#2A3446; --ink:#E8EDF5; --quiet:#9AA6B8; --lime:#A6F242; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+  a { color:var(--lime); }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 20px 0; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+  .brand { font-weight:800; font-size:20px; color:var(--ink); text-decoration:none; }
+  .brand span { color:var(--lime); }
+  nav a { color:var(--quiet); text-decoration:none; margin-left:18px; font-size:15px; }
+  nav a:hover { color:var(--ink); }
+  .hero { padding: 56px 0 40px; }
+  h1 { font-size: clamp(34px, 6vw, 54px); line-height:1.1; margin:0 0 16px; letter-spacing:-0.02em; }
+  .lead { font-size:20px; color:var(--quiet); max-width: 620px; margin:0 0 28px; }
+  .badge { display:inline-block; padding:12px 20px; border-radius:999px; background:var(--lime); color:var(--bg); font-weight:700; text-decoration:none; }
+  .soon { display:inline-block; margin-left:12px; color:var(--quiet); font-size:15px; }
+  .method { display:grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap:12px; margin: 40px 0 8px; }
+  .step { background:var(--panel); border-radius:14px; padding:18px 16px; }
+  .step b { display:block; font-size:40px; line-height:1; color:var(--lime); }
+  .step span { color:var(--quiet); font-size:14px; }
+  h2 { font-size:26px; margin: 56px 0 16px; }
+  .features { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap:16px; }
+  .feature { border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .feature h3 { margin:0 0 6px; font-size:18px; }
+  .feature p { margin:0; color:var(--quiet); font-size:15px; }
+  footer { margin-top:72px; padding:28px 0 40px; border-top:1px solid var(--line); color:var(--quiet); font-size:14px; }
+  footer a { color:var(--quiet); margin-right:18px; }
+  @media (max-width: 640px) {
+    .method { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .features { grid-template-columns: 1fr; }
+    .soon { display:block; margin:12px 0 0; }
+    nav a { margin: 0 18px 0 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="./">Measured <span>Reps</span></a>
+    <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+  </header>
+
+  <section class="hero">
+    <h1>Practice every measure until it's clean.</h1>
+    <p class="lead">Measured Reps is an iPhone app for drummers. Write a rhythm, hear it, and work it up with the 8-4-2-1 method, one measure at a time.</p>
+    <!-- Replace the span below with the App Store link once the app is live. -->
+    <span class="badge">Coming soon to the App Store</span>
+  </section>
+
+  <section aria-label="The 8-4-2-1 method">
+    <div class="method">
+      <div class="step"><b>8</b><span>Each measure 8 times</span></div>
+      <div class="step"><b>4</b><span>Then 4 times</span></div>
+      <div class="step"><b>2</b><span>Then 2 times</span></div>
+      <div class="step"><b>1</b><span>Then once, all the way through</span></div>
+    </div>
+    <p style="color:var(--quiet)">The app counts the repetitions for you, so you can keep your eyes on the music and your hands on the sticks.</p>
+  </section>
+
+  <h2>What you can do</h2>
+  <div class="features">
+    <div class="feature"><h3>Write it</h3><p>Build exercises note by note: 8ths, triplets, 16ths and more, with accents, sticking, flams, diddles and time signatures from 2/4 to 7/4.</p></div>
+    <div class="feature"><h3>Hear it</h3><p>Play it back with a click before you play it yourself.</p></div>
+    <div class="feature"><h3>Practice it</h3><p>8-4-2-1 walks you through every measure. Focused mode loops the hard spots, and Skeleton strips the ornaments so you can lock in the rhythm first.</p></div>
+    <div class="feature"><h3>See your progress</h3><p>Rate each run and see which tempos you play cleanly and which are still a challenge.</p></div>
+    <div class="feature"><h3>Share it</h3><p>Send an exercise to a student or a whole section. Sharing and practicing shared exercises are always free.</p></div>
+    <div class="feature"><h3>Keep time</h3><p>A metronome with subdivisions, accents, clave patterns and a soft pulse to keep you honest.</p></div>
+  </div>
+
+  <footer>
+    <a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a>
+    <p>© 2026 Measured Reps</p>
+  </footer>
+</div>
+</body>
+</html>
